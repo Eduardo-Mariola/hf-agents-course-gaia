@@ -1,0 +1,9 @@
+smolagents[mcp]
+openai
+ddgs
+markdownify
+wikipedia-api
+youtube-transcript-api
+pandas
+openpyxl
+requests
